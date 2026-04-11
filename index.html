@@ -1,38 +1,45 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
-    <head>
-        <meta charset="UTF-8">
-        <title>Portfólio Web</title>
-        <link rel="stylesheet" href="style.css">
-    </head>
-    
-    <body>
-        <header>
-            <h1>Meu Portfólio</h1>
-            <nav>
-                <a href="#perfil">Perfil</a>
-                <a href="#trabalhos">Trabalhos</a>
-            </nav>
-        </header>
-        
-        <main>
-            <section id="perfil">
-                <h2>Perfil</h2>
-                <p>
-                    Sou estudante da área de tecnologia com foco em desenvolvimento web.
-                    Tenho interesse em criar interfaces modernas e funcionais.
-                </p>
+<head>
+    <meta charset="UTF-8">
+    <title>Portfólio Web</title>
+    <link rel="stylesheet" href="style.css">
+</head>
 
-            </section>
-            <section id="trabalhos">
-                <h2>Trabalhos Desenvolvidos</h2>
-                <div id="projetos"></div>
-            </section>
-        </main>
-        
-        <footer>
-            <p>© 2026 - Osman da Silva Costa</p>
-        </footer>
-        <script src="app.js"></script>
-    </body>
-    </html>
+<body>
+    <header>
+        <h1>Meu Portfólio</h1>
+        <nav>
+            <a href="#perfil">Perfil</a>
+            <a href="#trabalhos">Trabalhos</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="perfil">
+            <h2>Perfil</h2>
+            <p>
+                Sou estudante da área de tecnologia com foco em desenvolvimento web.
+                Tenho interesse em criar interfaces modernas e funcionais. 
+                Sou bacharel em administração e atualmente estou me especializando em 
+                desenvolvimento de software.
+            </p>
+        </section>
+
+        <section id="trabalhos">
+            <h2>Trabalhos Desenvolvidos</h2>
+
+            <!-- AQUI O JS VAI RENDERIZAR -->
+            <div id="lista-projetos"></div>
+
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 - Osman da Silva Costa</p>
+    </footer>
+
+    <!-- CORRIGIDO: nome do arquivo -->
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,28 +1,36 @@
-const trabalhos = [
-  {
-    titulo: "Sistema Web Simples",
-    detalhe: "Aplicação com cadastro de usuários"
-  },
-  {
-    titulo: "Site Institucional",
-    detalhe: "Página informativa para empresa fictícia"
-  },
-  {
-    titulo: "Layout Adaptável",
-    detalhe: "Projeto com design responsivo"
-  }
-];
+document.addEventListener("DOMContentLoaded", () => {
 
-const area = document.getElementById("projetos");
+  const projetos = [
+    {
+      nome: "Loja Virtual",
+      descricao: "Plataforma de comércio eletrônico com gerenciamento de produtos e pedidos.",
+      link: "#"
+    },
+    {
+      nome: "Projeto de Site Pessoal",
+      descricao: "Página informativa para apresentação pessoal.",
+      link: "#"
+    },
+    {
+      nome: "Aplicativo de Tarefas",
+      descricao: "Gerenciamento de tarefas e produtividade.",
+      link: "#"
+    }
+  ];
 
-trabalhos.forEach(item => {
-  const bloco = document.createElement("div");
-  bloco.classList.add("item");
+  const lista = document.getElementById("lista-projetos");
 
-  bloco.innerHTML = `
-    <h3>${item.titulo}</h3>
-    <p>${item.detalhe}</p>
-  `;
+  projetos.forEach(projeto => {
+    const card = document.createElement("div");
+    card.classList.add("card");
 
-  area.appendChild(bloco);
+    card.innerHTML = `
+      <h3>${projeto.nome}</h3>
+      <p>${projeto.descricao}</p>
+      <a href="${projeto.link}" target="_blank">Ver projeto</a>
+    `;
+
+    lista.appendChild(card);
+  });
+
 });
