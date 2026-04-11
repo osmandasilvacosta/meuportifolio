@@ -10,14 +10,17 @@
     <header>
         <h1>Meu Portfólio</h1>
         <nav>
-            <a href="#perfil">Perfil</a>
-            <a href="#trabalhos">Trabalhos</a>
+            <ul>
+                <li><a href="#sobre">Sobre mim</a></li>
+                <li><a href="#projetos">Meus projetos</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
         </nav>
     </header>
 
     <main>
-        <section id="perfil">
-            <h2>Perfil</h2>
+        <section id="sobre">
+            <h2>Sobre mim</h2>
             <p>
                 Sou estudante da área de tecnologia com foco em desenvolvimento web.
                 Tenho interesse em criar interfaces modernas e funcionais. 
@@ -26,13 +29,33 @@
             </p>
         </section>
 
-        <section id="trabalhos">
-            <h2>Trabalhos Desenvolvidos</h2>
+        <section id="projetos">
+            <h2>Meus projetos</h2>
 
             <!-- AQUI O JS VAI RENDERIZAR -->
             <div id="lista-projetos"></div>
-
         </section>
+
+        <section id="contato">
+            <h2>Contato</h2>
+            <form action="#" method="post" id="meu-formulario">
+                <div class="campo">
+                    <label for="nome">Nome Completo:</label>
+                    <input type="text" id="nome" required>
+                </div>
+                <div class="campo">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" required>                
+                </div>
+                <div class="campo">
+                    <label for="msg">Mensagem de contato:</label>
+                    <textarea id="msg"></textarea>
+                </div>
+                
+                <button type="submit">Enviar Mensagem</button>
+            </form>
+        </section>
+        
     </main>
 
     <footer>

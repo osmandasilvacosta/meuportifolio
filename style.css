@@ -76,6 +76,73 @@ footer {
   padding: 10px;
 }
 
+form {
+    background-color: white;
+    padding: 40px;
+    border-radius: 16px;      
+    max-width: 550px;
+    margin: 40px auto;        
+    display: flex;
+    flex-direction: column;   
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+    border: 1px solid orange;
+    transition: 0.3s;
+}
+
+form:hover {
+    transform: translateY(-3px);
+}
+
+#contato h2 {
+    margin-bottom: 30px;
+    color: black;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;       
+}
+
+form label {
+    font-size: 0.85rem;
+    font-weight: 600;
+    margin-bottom: 6px;
+    text-transform: uppercase;
+}
+
+form input, form textarea {
+    padding: 14px;
+    border: 2px solid orange;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 1rem;
+    background-color: white;
+    color: black;
+    transition: 0.3s;
+}
+
+form input:focus, form textarea:focus {
+    outline: none;
+}
+
+form button {
+    margin-top: 10px;
+    padding: 16px;
+    background-color: orange;
+    color: var(--white);
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+form button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
 /* RESPONSIVO */
 @media (max-width: 768px) {
   header {
